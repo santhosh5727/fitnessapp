@@ -1,0 +1,7 @@
+{
+  "name": "Fit Flow AI",
+  "description": "An adaptive exercise personalization system that generates workouts based on your fitness level, available equipment, and recent performance history.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
